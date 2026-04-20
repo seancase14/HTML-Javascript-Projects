@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab-5 Practice</title>
+    <script defer src="json.js"></script>
+    <style>
+        body {
+            background-color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+    <h1>Product Lookup</h1>
+    <form id="productForm">
+        <label for="productId">Select product</label>
+        <select id="productId"></select>
+        <br><br>
+        <input type="submit" value="Lookup Product" onclick="showProduct(); return false;">
+    </form>
+
+    <h2 id="result">Product Description here</h2>
+</body>
+</html>

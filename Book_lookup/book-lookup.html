@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab-7</title>
+    <script src="lab7.js" defer></script>
+    <style>
+        #loading, #results {
+            display: none;
+        }
+        body {
+            background-color:lightgrey
+        }
+    </style>
+</head>
+<body>
+    <h1 id="title">Let's lookup some books</h1>
+    <h3>Enter a book name:</h3>
+    <form id="book-lookup" onsubmit="getBooks(); return false">
+        <input type="text" value="Lord of the Rings" id="book-title">
+        <button type="submit">Submit</button><br>
+    </form>
+
+    <h2 id="loading">Loading books...</h2>
+
+    <table id="results">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+            </tr>
+        </thead>
+        <tbody id="results-body">
+
+        </tbody>
+    </table>
+</body>
+</html>
